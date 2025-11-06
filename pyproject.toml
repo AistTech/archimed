@@ -1,0 +1,10 @@
+[project]
+name = "archimedes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx[http2]>=0.28.1",
+    "ujson>=5.11.0",
+]
